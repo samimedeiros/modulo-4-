@@ -11,4 +11,4 @@ elif no2 > no1:
     print(f"O numero maior é: {no2}")
 else:
     print("Os numeros sao iguais!")
-
+    print("Os numeros sao diferentes!")
