@@ -1,5 +1,5 @@
 print ("atividade")
-"Adicionar o codigo para pedir numeros inteiros
+#Adicionar o codigo para pedir numeros inteiros
 #Pedir dois numeros inteiros ao utilizador
 no1 = int(input("Introduzir um numero:"))
 no2= int(input("Introduzir outro numero:"))
