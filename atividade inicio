@@ -1,1 +1,14 @@
-print ("atividade')
+print ("atividade")
+
+#Pedir dois numeros inteiros ao utilizador
+no1 = int(input("Introduzir um numero:"))
+no2= int(input("Introduzir outro numero:"))
+
+#Indidar se os numeros são maiores ou iguais
+if no1 > no2:
+    print(f"O numero maior é: {no1}")
+elif no2 > no1:
+    print(f"O numero maior é: {no2}")
+else:
+    print("Os numeros sao iguais!")
+
