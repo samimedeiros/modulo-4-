@@ -1,15 +1,1 @@
 print ("atividade')
-#Pedir um numero inteiro ao utilizador
-
-try:
-    numero = int(input("Escrever um número inteiro: "))
-    
-#Verificar se o numero é inteiro, no intervalo determinado
-
-    if 0 <= numero <= 120:
-        print("Número válido:", numero)
-    else:
-        print("Erro: o número não está entre 0 e 120.")
-
-except ValueError:
-    print("Erro: isso não é um número inteiro válido.")
